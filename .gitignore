@@ -1,0 +1,17 @@
+# Ignore environment variables
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore data storage directory
+db_storage/
+
+# Ignore JSON data file
+chunks.json
+
+# Ignore virtual environment folder
+venv/
